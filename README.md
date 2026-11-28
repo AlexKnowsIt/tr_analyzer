@@ -12,7 +12,7 @@ einzelne Werte gesetzt werden (Format `ISIN<=0.2,ISIN>=0.1`).
 ## Installation
 
 ```bash
-pip install -r requirements.txt
+pip install --only-binary :all: -r requirements.txt
 ```
 
 ## Portfolio herunterladen
